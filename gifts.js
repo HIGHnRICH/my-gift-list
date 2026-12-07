@@ -40,5 +40,15 @@ window.gifts = [
     "alt": "Black three-tier record player stand with vinyl storage",
     "priceNote": "Sale price",
     "url": "https://www.takealot.com/3-tier-record-player-stand-black/PLID101911896"
+  },
+  {
+    "name": "LAMY Z 50 Fountain Pen Nib - Fine",
+    "shop": "LAMY South Africa",
+    "category": "Writing",
+    "price": 269,
+    "image": "https://lamy.co.za/cdn/shop/files/LYZ50F.webp?v=1732122041",
+    "alt": "LAMY Z 50 Fine fountain pen nib",
+    "priceNote": "Current price",
+    "url": "https://lamy.co.za/products/z50-fountain-pen-nib?variant=42980218765411"
   }
 ];
