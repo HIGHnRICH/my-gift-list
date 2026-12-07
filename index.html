@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Heinrich’s personal gift list with product photos, prices in rand and shop links.">
+  <meta name="theme-color" content="#0d0b0b">
+  <title>Heinrich’s Gift List</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="gifts.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header class="masthead wrap">
+    <span class="signature"><span aria-hidden="true">✦</span> Heinrich’s wishlist</span>
+    <a href="#gifts">Browse gifts</a>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <h1 id="title">GIFT LIST</h1>
+      <div class="record" aria-hidden="true"><span></span></div>
+      <div class="hero-caption">
+        <p>For the record.</p>
+        <span>Things I’d love to have.</span>
+      </div>
+    </section>
+    <section id="gifts" aria-labelledby="gifts-title">
+      <div class="section-heading">
+        <h2 id="gifts-title">On the wishlist</h2>
+        <span id="count"></span>
+      </div>
+      <div id="gift-list" class="grid"></div>
+      <noscript><p>Enable JavaScript to view the gift list.</p></noscript>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>Heinrich’s gift list</span>
+    <span>Prices in ZAR. Check each shop for the latest price.</span>
+  </footer>
+  <template id="gift-card">
+    <article class="card">
+      <figure>
+        <img loading="lazy" alt="">
+        <figcaption hidden></figcaption>
+      </figure>
+      <div class="card-body">
+        <p class="meta"></p>
+        <h3></h3>
+        <div class="price-row"><strong></strong><small></small></div>
+        <a class="shop-link"></a>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
