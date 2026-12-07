@@ -9,9 +9,9 @@ Copy an entry in `gifts.js` and replace its name, shop, category, price, photo U
 ## Price sources
 
 - [Mr Vinyl listing](https://www.mrvinyl.co.za/shop/audio-technica-at-lp60xbt-turntable/) showed R4,990.
-- [Cameraworld indexed listing](https://cameraworld.co.za/product/canon-selphy-printer-cp1500-white/) showed R2,795.
+- [Cameraworld listing](https://cameraworld.co.za/product/canon-selphy-printer-cp1500-white/) showed a sale price of R1,945.
 - [Bob Shop listing](https://www.bobshop.co.za/vintage-smith-corona-skyriter-1950s-typewriter/p/704575167) showed R1,950.
-- [Takealot listing](https://www.takealot.com/3-tier-record-player-stand-black/PLID101911896) showed R899.
+- [Takealot listing](https://www.takealot.com/3-tier-record-player-stand-black/PLID101911896) showed a sale price of R899.
 
 ## GitHub Pages
 

@@ -6,17 +6,17 @@ window.gifts = [
     "price": 4990,
     "image": "https://www.mrvinyl.co.za/wp-content/uploads/2021/12/audio-technica-lp60xbt-1.jpg",
     "alt": "Black Audio-Technica turntable with its clear dust cover raised",
-    "priceNote": "Listing price",
+    "priceNote": "Current price",
     "url": "https://www.mrvinyl.co.za/shop/audio-technica-at-lp60xbt-turntable/"
   },
   {
     "name": "Canon SELPHY CP1500 Printer",
     "shop": "Cameraworld",
     "category": "Photography",
-    "price": 2795,
+    "price": 1945,
     "image": "https://cameraworld.co.za/wp-content/uploads/siproduct-29421-18493-bb9aa696f030818f09d020edcf97e2e522298258_optimized.webp",
     "alt": "White Canon SELPHY CP1500 photo printer",
-    "priceNote": "Listing price",
+    "priceNote": "Sale price",
     "url": "https://cameraworld.co.za/product/canon-selphy-printer-cp1500-white/"
   },
   {
@@ -26,7 +26,7 @@ window.gifts = [
     "price": 1950,
     "image": "https://img.bobshop.co.za/image/upload/f_auto,q_auto:eco,d_notfound.png/user_images/121/3561121/240713045627_DSC_1293.jpg",
     "alt": "1950s Smith Corona Skyriter beside its metal carry case",
-    "priceNote": "Listing price",
+    "priceNote": "Current price",
     "url": "https://www.bobshop.co.za/vintage-smith-corona-skyriter-1950s-typewriter/p/704575167"
   },
   {
@@ -36,7 +36,7 @@ window.gifts = [
     "price": 899,
     "image": "https://media.takealot.com/covers_images/87a50e1c5c0f4d5d8e6edd0a98284e83/s-pdpxl.file",
     "alt": "Black three-tier record player stand with vinyl storage",
-    "priceNote": "Listing price",
+    "priceNote": "Sale price",
     "url": "https://www.takealot.com/3-tier-record-player-stand-black/PLID101911896"
   }
 ];
