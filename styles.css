@@ -56,29 +56,23 @@ h1 {
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
-.record {
+.hero-portrait {
   position: absolute;
   z-index: -1;
-  right: 3%;
-  top: 18%;
-  width: clamp(14rem, 38vw, 35rem);
-  aspect-ratio: 1;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  transform: rotate(-21deg) scaleY(.86);
-  border: 1px solid #634247;
-  box-shadow: 0 2rem 4rem #000c, inset 0 0 1.5rem #000;
-  background:
-    repeating-radial-gradient(circle, #ffffff00 0 2px, #ffffff24 3px, #ffffff00 4px 6px),
-    conic-gradient(from 8deg, #101010, #381d22, #090909 28%, #130e0e, #64303a, #130c0e 63%, #060606 79%, #262024, #101010);
+  right: 4%;
+  top: 5%;
+  width: clamp(15rem, 38vw, 31rem);
+  aspect-ratio: 511 / 603;
+  overflow: hidden;
+  mask-image: radial-gradient(ellipse 73% 76% at 53% 46%, #000 48%, transparent 100%);
 }
-.record span {
-  width: 32%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  border: 2px solid #11090a;
-  background: radial-gradient(circle, #080808 0 4%, transparent 5% 31%, #f467704d 32% 33%, transparent 34%), linear-gradient(135deg, #c52b3b, #53131d);
+.hero-portrait img {
+  /* Frame the photo inside the original PNG's white margins. */
+  position: absolute;
+  left: -41.1%;
+  top: -6.14%;
+  width: 141.1%;
+  height: auto;
 }
 .hero-caption { padding: 2rem 0; text-shadow: 0 2px 12px #000; }
 .hero-caption p { margin: 0 0 .3rem; font: 800 clamp(2.6rem, 6vw, 5.8rem)/.9 var(--display); text-transform: uppercase; }
@@ -108,6 +102,6 @@ footer { border-top: 1px solid var(--line); padding-block: 1.5rem; }
   .masthead { letter-spacing: .05em; }
   .hero { min-height: 19rem; }
   h1 { top: 5%; font-size: 21vw; }
-  .record { top: 18%; right: -1.75rem; }
+  .hero-portrait { top: 16%; right: -1rem; }
   .grid { grid-template-columns: 1fr; }
 }
