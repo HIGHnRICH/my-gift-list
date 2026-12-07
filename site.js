@@ -25,6 +25,12 @@ for (const gift of gifts) {
   card.querySelector(".meta").textContent = gift.category;
   card.querySelector("h3").textContent = gift.name;
   card.querySelector("strong").textContent = gift.price == null ? "See shop for price" : formatPrice.format(gift.price);
+  if (gift.price != null && gift.listPrice > gift.price) {
+    const listPrice = card.querySelector("del");
+    listPrice.textContent = formatPrice.format(gift.listPrice);
+    listPrice.setAttribute("aria-label", `Original price ${listPrice.textContent}`);
+    listPrice.hidden = false;
+  }
   card.querySelector("small").textContent = gift.priceNote;
   const link = card.querySelector(".shop-link");
   link.href = gift.url;

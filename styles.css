@@ -91,6 +91,8 @@ figcaption { position: absolute; right: .5rem; bottom: .5rem; background: #15101
 .meta { font-size: .875rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--red); margin: 0 0 .45rem; }
 h3 { font: 800 1.75rem/1.05 var(--display); margin: 0 0 1rem; }
 .price-row { display: grid; gap: .3rem; margin-top: auto; }
+.price-amounts { display: flex; flex-wrap: wrap; gap: .25rem .6rem; align-items: baseline; }
+.price-amounts del { opacity: .55; }
 .price-row strong { font-size: 1.125rem; }
 .price-row small { color: var(--muted); font-size: .8rem; }
 .shop-link { display: block; padding-block: .75rem; margin-top: .75rem; border-top: 1px solid var(--line); text-underline-offset: .22rem; font-size: .875rem; }
