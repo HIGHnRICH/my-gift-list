@@ -61,5 +61,15 @@ window.gifts = [
     "alt": "Edifier R990BT studio speakers",
     "priceNote": "Sale price",
     "url": "https://www.takealot.com/edifier-r990bt-studio-quaility-speaker/PLID95949958"
+  },
+  {
+    "name": "Eminem – Encore Vinyl",
+    "shop": "Echo’s Record Bar",
+    "category": "Audio",
+    "price": 1499,
+    "image": "https://echosrecordbar.s3.af-south-1.amazonaws.com/710075/conversions/758707-medium.jpg?v=1741290628",
+    "alt": "Cover artwork for Eminem’s Encore vinyl",
+    "priceNote": "Current price",
+    "url": "https://echosrecordbar.co.za/product/758707-eminem-encore-vinyl"
   }
 ];
