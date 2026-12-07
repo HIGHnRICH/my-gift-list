@@ -50,5 +50,16 @@ window.gifts = [
     "alt": "LAMY Z 50 Fine fountain pen nib",
     "priceNote": "Current price",
     "url": "https://lamy.co.za/products/z50-fountain-pen-nib?variant=42980218765411"
+  },
+  {
+    "name": "Edifier R990BT Studio Quality Speaker",
+    "shop": "Takealot",
+    "category": "Audio",
+    "price": 1899,
+    "listPrice": 2899,
+    "image": "https://media.takealot.com/covers_images/c0797298cfda4c2c96beb8cb98814d1e/s-pdpxl.file",
+    "alt": "Edifier R990BT studio speakers",
+    "priceNote": "Sale price",
+    "url": "https://www.takealot.com/edifier-r990bt-studio-quaility-speaker/PLID95949958"
   }
 ];
